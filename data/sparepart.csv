@@ -1,0 +1,501 @@
+produk,kategori,harga,kualitas,daya_tahan,rating,stok,jenis_motor
+Ipone Street,Oli,127000,9,8,4.5,5,Sport
+Brisk Silver Super,Busi,54000,7,8,4.5,121,Sport
+Yuasa Lithium Pro,Aki,224000,5,6,4.2,50,Sport
+RCA Racing Ultra,Kampas Rem,67000,9,8,4.5,20,Matic
+Bosch Iridium IX Ultra,Busi,52000,7,6,4.4,61,Sport
+TDR Teflon Set,V-Belt & Roller,91000,6,5,4.1,26,Matic
+Gates Powerlink Standard V-Belt Super,V-Belt & Roller,146000,9,8,4.8,76,Matic
+Denso Platinum Super,Busi,85000,8,9,4.4,83,Matic
+Daytona Twin Iridium,Busi,84000,8,7,4.5,129,Sport
+Daytona Standard Super,Busi,109000,10,9,4.9,64,Matic
+Bosch Silver Ultra,Busi,62000,7,6,4.2,134,Bebek
+Showal GP Series Pro,Shockbreaker,757000,7,6,4.4,41,Sport
+NGK Standard,Busi,104000,10,10,4.9,70,Bebek
+Yuasa GTZ5S X,Aki,381000,8,9,4.4,48,Matic
+Liqui Moly MPX2 V2,Oli,128000,9,10,4.5,38,Sport
+DID Hyper Chain Series,Rantai & Gear,408000,9,10,4.6,6,Bebek
+Michelin Fasti Pro,Ban,466000,10,10,4.8,72,Sport
+Champion Super Iridium Ultra,Busi,36000,6,5,4.1,92,Matic
+Bosch Standard Pro,Busi,81000,8,7,4.4,147,Bebek
+RK Takasago Heavy Duty Set Ultra,Rantai & Gear,405000,9,10,4.8,128,Sport
+DID Racing Edition Series,Rantai & Gear,484000,10,10,4.7,100,Sport
+GS Astra Lithium Max,Aki,429000,9,9,4.5,51,Matic
+NGK Platinum,Busi,82000,8,7,4.6,104,Bebek
+Battlax Sea Hawk V2,Ban,416000,9,8,4.6,71,Sport
+AHM Astra Racing Roller V2,V-Belt & Roller,63000,5,5,4.1,71,Matic
+FDR Fasti Pro Ultra,Ban,181000,5,6,4.0,21,Matic
+Yamalube Street X,Oli,104000,7,7,4.2,117,Bebek
+RCA Ceramic Super,Kampas Rem,32000,6,6,4.1,42,Bebek
+Castrol Power1 Racing Pro,Oli,93000,7,7,4.3,81,Sport
+TDR Double Iridium Series,Busi,86000,8,8,4.4,70,Matic
+Champion Iridium IX Pro,Busi,53000,6,7,4.4,7,Sport
+Denso Double Iridium Super,Busi,62000,7,8,4.3,132,Matic
+DBS DTG Ultra,Shockbreaker,1194000,10,9,4.9,146,Bebek
+TDR Twin Iridium Pro,Busi,28000,5,5,4.0,59,Matic
+AHM Astra Racing Roller Max,V-Belt & Roller,104000,7,6,4.4,32,Matic
+SSS Racing Edition Series,Rantai & Gear,470000,10,10,4.6,37,Matic
+GS Astra GM5Z Series,Aki,482000,10,10,4.8,33,Matic
+Bosch M6 V2,Aki,433000,9,8,4.5,52,Sport
+Gates Powerlink Standard V-Belt Max,V-Belt & Roller,69000,5,5,3.9,57,Matic
+Shell Advance Supreme Series,Oli,109000,7,6,4.5,98,Sport
+Elig Sintered X,Kampas Rem,36000,6,6,4.3,147,Bebek
+Liqui Moly Briliant Series,Oli,104000,7,6,4.4,103,Sport
+Tajima Racing Edition Max,Rantai & Gear,284000,7,6,4.3,96,Sport
+Dunlop Turino,Ban,474000,10,9,4.8,33,Bebek
+IRC Sport XR Max,Ban,246000,6,7,4.1,106,Bebek
+Mitsuboshi Standard V-Belt Max,V-Belt & Roller,86000,6,5,4.1,139,Matic
+Kayaba Zeto Z-Series Max,Shockbreaker,1201000,10,10,4.9,55,Matic
+TDR Platinum Super,Busi,64000,7,8,4.4,122,Bebek
+Denso Super Iridium V2,Busi,76000,8,8,4.4,115,Matic
+AHM Astra Racing Series,Kampas Rem,65000,9,9,4.8,123,Matic
+Motul Super X,Oli,105000,7,7,4.3,20,Matic
+AHM Astra Standard V-Belt Pro,V-Belt & Roller,131000,8,8,4.6,140,Matic
+Aspira Premio Pro V2,Ban,461000,10,9,4.8,150,Matic
+Swallow City Grip X,Ban,478000,10,10,5.0,60,Sport
+Brisk Silver Max,Busi,50000,6,7,4.1,125,Bebek
+Elig Gold,Kampas Rem,39000,6,6,4.1,124,Matic
+Ride It DTG Pro,Shockbreaker,1043000,9,9,4.6,120,Matic
+Aspira Lithium Ultra,Aki,325000,7,8,4.4,122,Matic
+FDR Axcera Pro,Ban,238000,6,5,4.3,133,Matic
+Gates Powerlink Racing Roller X,V-Belt & Roller,176000,10,9,4.9,36,Matic
+Sinnob Standard Set Super,Rantai & Gear,413000,9,10,4.6,97,Matic
+DBS Hybrid Ultra,Shockbreaker,753000,7,7,4.3,111,Matic
+Elig Ceramic Ultra,Kampas Rem,65000,9,8,4.5,35,Matic
+IRC Pro Max,Ban,178000,5,5,3.9,72,Sport
+IRC Axcera Max,Ban,353000,8,7,4.3,58,Matic
+GS Astra Gel MTZ5S Pro,Aki,233000,5,5,4.0,85,Bebek
+Toyo Standard Dry Series,Aki,385000,8,8,4.5,72,Sport
+TDR 428 Gold V2,Rantai & Gear,285000,7,6,4.5,135,Sport
+Michelin Sea Hawk Max,Ban,418000,9,8,4.6,129,Sport
+Ride It Extreme Super,Shockbreaker,1041000,9,9,4.7,29,Bebek
+AHM Astra Double Cog Super,V-Belt & Roller,140000,9,8,4.7,87,Matic
+Toyo Standard Dry,Aki,335000,7,8,4.3,137,Bebek
+Nissin Ceramic,Kampas Rem,16000,5,5,4.2,42,Sport
+Motul Street Max,Oli,148000,10,9,4.8,82,Matic
+Mitsuboshi Double Cog V2,V-Belt & Roller,166000,10,10,5.0,29,Matic
+TDR Heavy Duty Set Series,Rantai & Gear,204000,6,5,4.2,94,Sport
+TDR Super Iridium Super,Busi,118000,10,9,4.6,88,Matic
+Michelin Sport XR Max,Ban,169000,5,6,3.9,84,Matic
+IRC Pro Super,Ban,464000,10,10,4.8,113,Matic
+AHM Astra Standard V-Belt X,V-Belt & Roller,136000,8,7,4.6,6,Matic
+TDR Silver Super,Busi,55000,7,7,4.3,96,Sport
+Bosch Standard Max,Busi,37000,6,7,4.4,137,Matic
+Bendix Heavy Duty Series,Kampas Rem,82000,10,10,4.7,146,Sport
+FDR Sea Hawk Pro,Ban,238000,6,5,4.3,53,Matic
+Federal Racing Edition,Rantai & Gear,142000,5,5,4.2,92,Sport
+Toyo Gel MTZ5S Super,Aki,339000,7,6,4.3,48,Sport
+KTC Hybrid,Shockbreaker,1192000,10,10,4.6,136,Matic
+Kawahara Double Cog Max,V-Belt & Roller,118000,7,6,4.5,100,Matic
+Indoparts Gold Pro,Kampas Rem,41000,6,6,4.4,110,Bebek
+Indoparts Standard Set,Rantai & Gear,476000,10,9,5.0,135,Matic
+YSS Z-Series Pro,Shockbreaker,890000,8,7,4.4,77,Bebek
+Motul Stroke 4 Ultra,Oli,73000,6,6,4.3,123,Bebek
+CLD Set Premium Super,V-Belt & Roller,80000,6,5,4.3,56,Matic
+DID 428 Gold Pro,Rantai & Gear,475000,10,9,4.7,89,Sport
+Dunlop Pro Series,Ban,229000,6,7,4.1,143,Sport
+Liqui Moly AX5 Ultra,Oli,140000,10,10,4.7,7,Bebek
+Ride It GP Series,Shockbreaker,1195000,10,9,4.9,122,Sport
+Shell Advance SPX2 Ultra,Oli,62000,5,5,3.9,32,Bebek
+Motobatt Gel MTZ5S V2,Aki,427000,9,9,4.5,101,Sport
+Motul SPX2 Super,Oli,73000,5,5,4.2,135,Bebek
+Maxxis Eco X,Ban,243000,6,5,4.0,135,Bebek
+Sinnob Standard Set Max,Rantai & Gear,150000,5,5,4.2,96,Sport
+Fastbike DTG Pro,Shockbreaker,907000,8,9,4.4,62,Sport
+Bosch Silver X,Busi,37000,5,5,4.2,89,Matic
+Aspira Premio Axcera Series,Ban,232000,6,7,4.2,15,Bebek
+FDR Blaze Ultra,Ban,412000,9,9,4.7,87,Bebek
+Federal Oil SPX2 Pro,Oli,81000,6,5,4.3,55,Sport
+Ahm Oil Supreme V2,Oli,101000,7,7,4.4,70,Sport
+NGK Twin Iridium V2,Busi,65000,7,6,4.2,136,Matic
+CLD Standard V-Belt Pro,V-Belt & Roller,139000,8,9,4.3,37,Matic
+Swallow City Grip Max,Ban,479000,10,9,4.9,91,Matic
+Gates Powerlink Teflon Set X,V-Belt & Roller,104000,7,6,4.2,102,Matic
+SSS Baja Set V2,Rantai & Gear,352000,8,9,4.4,139,Matic
+Nissin Sintered,Kampas Rem,61000,9,8,4.5,119,Matic
+Bendix Racing,Kampas Rem,19000,5,5,3.9,120,Sport
+Indoparts Baja Set Super,Rantai & Gear,281000,7,7,4.5,83,Bebek
+Elig Standard,Kampas Rem,34000,5,6,4.2,90,Bebek
+Aspira Premio Eco Max,Ban,238000,6,6,4.4,110,Sport
+YSS Tabung Atas,Shockbreaker,906000,8,8,4.4,55,Sport
+Bando Racing Roller Ultra,V-Belt & Roller,108000,7,6,4.4,51,Matic
+KTC DTG Pro,Shockbreaker,751000,7,6,4.5,12,Sport
+Elig Sintered,Kampas Rem,69000,10,10,4.8,130,Bebek
+Bando Teflon Set Max,V-Belt & Roller,143000,9,10,4.6,97,Matic
+Ohlins GP Series V2,Shockbreaker,1051451,10,10,5.0,14,Sport
+Sinnob Hyper Chain Series,Rantai & Gear,412000,9,9,4.6,37,Matic
+Castrol Power1 Supreme Pro,Oli,71000,5,5,3.9,63,Sport
+AHM Astra Double Cog V2,V-Belt & Roller,86000,6,5,4.0,80,Matic
+Kayaba Zeto Extreme Super,Shockbreaker,1202000,10,9,4.7,22,Matic
+Mitsuboshi Double Cog,V-Belt & Roller,109000,7,7,4.3,145,Matic
+SSS 428 Gold V2,Rantai & Gear,351000,8,7,4.6,127,Bebek
+Top1 AX7 Pro,Oli,126000,9,8,4.8,82,Matic
+Federal Hyper Chain Max,Rantai & Gear,270000,7,7,4.3,16,Sport
+TDR Teflon Set Pro,V-Belt & Roller,87000,6,5,4.2,45,Matic
+Kawahara Double Cog Super,V-Belt & Roller,69000,5,5,4.1,19,Matic
+KTC Tabung Atas,Shockbreaker,1201000,10,9,4.7,110,Bebek
+Motobatt Gel MTZ5S Max,Aki,372000,8,7,4.5,95,Matic
+GS Astra MBTX4U Super,Aki,438000,9,10,4.8,128,Bebek
+SSS Standard Set V2,Rantai & Gear,477000,10,9,4.9,68,Bebek
+SGP Suzuki Racing,Kampas Rem,35000,7,8,4.4,44,Matic
+Bando Standard V-Belt Ultra,V-Belt & Roller,72000,5,6,3.9,57,Matic
+Kawahara Double Cog V2,V-Belt & Roller,172000,10,9,4.8,108,Matic
+Top1 AX7,Oli,119000,8,7,4.3,18,Sport
+RK Takasago Standard Set Pro,Rantai & Gear,407000,9,8,4.5,115,Matic
+Bosch YTZ4V,Aki,336000,7,7,4.5,114,Matic
+Bosch Twin Iridium V2,Busi,59000,7,8,4.4,138,Matic
+Federal Oil Gold Ultra,Oli,124000,9,8,4.7,119,Matic
+Bendix Ceramic Super,Kampas Rem,26000,6,7,4.4,25,Matic
+Bosch Standard Dry Max,Aki,379000,8,8,4.4,63,Sport
+RK Takasago 428 Gold Ultra,Rantai & Gear,480000,10,10,5.0,73,Matic
+Toyo Lithium Pro,Aki,335000,7,6,4.2,7,Bebek
+Indoparts Racing Edition,Rantai & Gear,287000,7,8,4.5,141,Sport
+RK Takasago Hyper Chain Pro,Rantai & Gear,404000,9,9,4.7,17,Sport
+Sinnob 428 Gold X,Rantai & Gear,417000,9,8,4.5,28,Matic
+Denso Standard Max,Busi,111000,10,10,4.9,82,Sport
+Mitsuboshi Set Premium Ultra,V-Belt & Roller,111000,7,8,4.4,7,Matic
+AHM Astra Set Premium Super,V-Belt & Roller,155000,9,10,4.5,45,Matic
+Fastbike Mono Premium V2,Shockbreaker,1041000,9,10,4.5,35,Bebek
+Pirelli Angel CiTY V2,Ban,292000,7,6,4.5,95,Bebek
+Motobatt Standard Dry Super,Aki,477000,10,10,4.8,69,Bebek
+Kayaba Zeto Extreme V2,Shockbreaker,593000,6,6,4.2,131,Matic
+AHM Astra Double Cog Max,V-Belt & Roller,164000,10,9,4.9,148,Matic
+Daytona Twin Iridium Super,Busi,37000,6,5,4.1,116,Matic
+Bando Racing Roller Super,V-Belt & Roller,142000,9,9,4.6,117,Matic
+Federal Gold,Kampas Rem,40000,6,7,4.0,24,Sport
+Shorai GM5Z Max,Aki,327000,7,8,4.2,59,Sport
+Gates Powerlink Set Premium X,V-Belt & Roller,163000,10,10,4.7,100,Matic
+Shorai GTZ5S Super,Aki,420000,9,9,4.7,22,Matic
+Shell Advance Scooter LE V2,Oli,109000,7,8,4.2,122,Matic
+RK Takasago Heavy Duty Set Super,Rantai & Gear,220000,6,5,4.4,44,Bebek
+AHM Astra Ceramic X,Kampas Rem,68000,10,10,4.7,101,Sport
+AHM Astra Ceramic Series,Kampas Rem,65000,9,9,4.6,31,Bebek
+SSS Standard Set Pro,Rantai & Gear,204000,6,5,4.1,102,Bebek
+Daytona Platinum V2,Busi,33000,5,6,4.2,59,Sport
+Ohlins Extreme V2,Shockbreaker,1372728,10,10,5.0,120,Sport
+NGK Platinum Pro,Busi,35000,5,5,4.0,50,Sport
+Daytona Heavy Duty X,Kampas Rem,41000,7,7,4.4,54,Bebek
+Aspira GTZ5S Super,Aki,389000,8,7,4.4,78,Matic
+Top1 Supreme Pro,Oli,69000,5,6,4.1,28,Matic
+Corsa Platinum City Grip Series,Ban,419000,9,10,4.5,41,Sport
+Bosch GTZ5S V2,Aki,221000,5,5,3.9,122,Bebek
+YSS Mono Premium Series,Shockbreaker,1050000,9,8,4.6,134,Bebek
+YSS Tabung Atas V2,Shockbreaker,1194000,10,10,4.8,80,Bebek
+Yamalube Supreme Ultra,Oli,63000,5,6,3.9,41,Bebek
+NGK Twin Iridium Pro,Busi,106000,10,10,4.7,86,Sport
+Aspira Premio Angel CiTY,Ban,304000,7,8,4.4,21,Sport
+Pertamina Enduro Scooter LE V2,Oli,138000,9,8,4.6,109,Matic
+TDR Teflon Set Ultra,V-Belt & Roller,90000,6,6,4.0,115,Matic
+Shorai YTZ4V V2,Aki,220000,5,6,4.0,149,Matic
+Kayaba Zeto Extreme,Shockbreaker,1209000,10,9,5.0,10,Matic
+Fastbike Mono Premium Ultra,Shockbreaker,1055000,9,8,4.5,42,Sport
+Castrol Power1 Scooter LE Pro,Oli,154000,10,10,4.6,104,Matic
+Maxxis Platinum X,Ban,294000,7,7,4.4,73,Sport
+Battlax Blaze Series,Ban,351000,8,7,4.5,120,Bebek
+Shorai Standard Dry,Aki,272000,6,6,4.1,90,Bebek
+Aspira GTZ5S X,Aki,371000,8,8,4.6,63,Sport
+Shorai GM5Z Pro,Aki,339000,7,6,4.4,18,Bebek
+SSS Hyper Chain Ultra,Rantai & Gear,344000,8,7,4.6,100,Sport
+SGP Suzuki Gold X,Kampas Rem,55000,8,8,4.4,119,Matic
+Swallow Fasti Pro X,Ban,174000,5,5,4.1,60,Sport
+CLD Set Premium,V-Belt & Roller,147000,9,10,4.7,109,Matic
+Bendix Racing Super,Kampas Rem,64000,9,8,4.8,145,Sport
+Motobatt GM5Z Super,Aki,325000,7,7,4.5,10,Bebek
+SGP Suzuki Standard X,Kampas Rem,21000,5,5,3.9,23,Matic
+Toyo Lithium Ultra,Aki,370000,8,8,4.5,147,Matic
+AHM Astra Racing V2,Kampas Rem,46000,8,9,4.6,15,Sport
+Liqui Moly MPX2 Pro,Oli,108000,8,9,4.6,6,Matic
+Pertamina Enduro Super Series,Oli,91000,7,6,4.4,12,Bebek
+NGK Silver,Busi,89000,9,10,4.6,58,Bebek
+NGK Super Iridium X,Busi,110000,10,10,4.8,148,Sport
+Sinnob Heavy Duty Set Pro,Rantai & Gear,278000,7,8,4.4,34,Bebek
+Federal Oil Street Pro,Oli,114000,8,9,4.6,143,Matic
+Bendix Standard Series,Kampas Rem,37000,6,7,4.4,98,Matic
+Shorai YTZ4V Ultra,Aki,432000,9,9,4.6,150,Matic
+Mitsuboshi Standard V-Belt V2,V-Belt & Roller,120000,8,9,4.3,27,Matic
+KTC Tabung Atas Series,Shockbreaker,1206000,10,10,4.8,43,Bebek
+Pertamina Enduro Racing X,Oli,119000,8,8,4.6,145,Sport
+Aspira YTZ4V Max,Aki,320000,7,8,4.3,90,Bebek
+DID Racing Edition,Rantai & Gear,477000,10,9,5.0,146,Matic
+Shorai YTZ4V Series,Aki,273000,6,5,4.4,68,Matic
+Yamalube SPX2 Ultra,Oli,152000,10,10,4.8,117,Sport
+SGP Suzuki Standard,Kampas Rem,53000,8,8,4.5,146,Matic
+Ride It Extreme,Shockbreaker,1042000,9,9,4.5,99,Matic
+Maxxis Sport XR Pro,Ban,362000,8,9,4.6,76,Matic
+IRC Pro Ultra,Ban,353000,8,8,4.6,26,Sport
+Dunlop Fasti Pro Series,Ban,244000,6,5,4.3,93,Bebek
+Daytona Heavy Duty Super,Kampas Rem,56000,8,8,4.5,144,Bebek
+Pertamina Enduro SPX2,Oli,123000,8,9,4.7,138,Bebek
+NGK Standard Max,Busi,36000,5,6,4.1,45,Sport
+Brisk Twin Iridium Ultra,Busi,86000,8,8,4.5,150,Sport
+Federal Gold Ultra,Kampas Rem,64000,9,8,4.8,133,Bebek
+Mitsuboshi Set Premium X,V-Belt & Roller,145000,9,8,4.7,145,Matic
+Shell Advance AX7 Super,Oli,105000,7,8,4.3,8,Matic
+RCA Eco Fit Super,Kampas Rem,43000,6,7,4.2,112,Matic
+IRC Platinum Ultra,Ban,472000,10,9,4.8,73,Matic
+TDR Racing Pro,Kampas Rem,65000,9,10,4.5,111,Matic
+SSS Standard Set Max,Rantai & Gear,221000,6,7,4.2,137,Sport
+TDR Racing,Kampas Rem,42000,7,7,4.5,121,Matic
+Showal Hybrid V2,Shockbreaker,891000,8,9,4.4,75,Sport
+Mitsuboshi Set Premium Pro,V-Belt & Roller,116000,7,6,4.2,106,Matic
+Dunlop Platinum Ultra,Ban,358000,8,9,4.5,127,Bebek
+Sinnob Hyper Chain Max,Rantai & Gear,414000,9,9,4.8,118,Sport
+Corsa Platinum Sea Hawk Max,Ban,187000,5,5,4.2,84,Sport
+RK Takasago Baja Set,Rantai & Gear,215000,6,6,4.4,70,Sport
+Bando Racing Roller V2,V-Belt & Roller,160000,10,10,4.7,56,Matic
+Daytona Racing Ultra,Kampas Rem,74000,10,10,5.0,21,Matic
+Mitsuboshi Teflon Set Series,V-Belt & Roller,136000,8,7,4.7,89,Matic
+Zeneos Blaze Super,Ban,463000,10,9,4.6,47,Matic
+TDR Iridium IX Pro,Busi,44000,6,7,4.2,41,Sport
+Evalube Gold Super,Oli,63000,5,5,3.9,86,Bebek
+Daytona Iridium IX Series,Busi,115000,10,10,4.8,71,Sport
+Ahm Oil MPX2 V2,Oli,127000,9,9,4.6,142,Sport
+Aspira Premio Angel CiTY Max,Ban,186000,5,5,4.1,124,Sport
+NGK Super Iridium Ultra,Busi,29000,5,6,4.1,100,Sport
+YSS GP Series,Shockbreaker,1194000,10,10,4.7,91,Matic
+FDR City Grip Series,Ban,407000,9,10,4.6,31,Matic
+Fastbike GP Series V2,Shockbreaker,1049000,9,8,4.8,17,Bebek
+Ahm Oil Street Ultra,Oli,63000,5,5,4.0,103,Matic
+Bendix Ceramic Series,Kampas Rem,62000,8,7,4.4,102,Sport
+TDR Racing Roller X,V-Belt & Roller,131000,8,8,4.6,94,Matic
+Gates Powerlink Double Cog Super,V-Belt & Roller,168000,10,10,5.0,100,Matic
+Swallow Sea Hawk,Ban,461000,10,10,4.7,33,Bebek
+DID Standard Set,Rantai & Gear,138000,5,5,3.9,75,Bebek
+Yamalube Gold X,Oli,91000,6,6,4.0,107,Sport
+Pirelli Axcera Ultra,Ban,182000,5,6,4.1,146,Sport
+Gates Powerlink Set Premium Pro,V-Belt & Roller,63000,5,5,4.2,116,Matic
+Daytona Gold Series,Kampas Rem,65000,9,9,4.5,100,Sport
+Pirelli Sport XR Pro,Ban,291000,7,8,4.2,122,Sport
+Shorai Lithium X,Aki,220000,5,5,4.1,35,Matic
+Corsa Platinum Eco Pro,Ban,183000,5,6,3.9,110,Bebek
+CLD Racing Roller,V-Belt & Roller,112000,7,6,4.2,65,Matic
+Motobatt MBTX4U X,Aki,328000,7,8,4.3,124,Sport
+Bosch Super Iridium X,Busi,109000,10,10,4.9,144,Sport
+AHM Astra Teflon Set Ultra,V-Belt & Roller,142000,9,10,4.7,126,Matic
+Brisk Twin Iridium V2,Busi,70000,7,7,4.3,58,Matic
+Tajima 428 Gold,Rantai & Gear,354000,8,8,4.4,59,Bebek
+Fastbike Tabung Atas Pro,Shockbreaker,596000,6,5,4.2,51,Sport
+Zeneos Platinum,Ban,171000,5,5,4.0,32,Bebek
+Sinnob Standard Set,Rantai & Gear,337000,8,9,4.5,8,Sport
+FDR Fasti Pro Super,Ban,471000,10,9,4.8,123,Sport
+Zeneos Pro Ultra,Ban,182000,5,6,4.0,78,Matic
+Indoparts Gold Max,Kampas Rem,58000,8,8,4.6,57,Matic
+Federal Standard Set Pro,Rantai & Gear,272000,7,8,4.4,15,Bebek
+Shell Advance AX7 X,Oli,74000,5,5,4.2,68,Bebek
+Pertamina Enduro MPX2 X,Oli,75000,5,5,3.9,76,Matic
+Mitsuboshi Standard V-Belt Ultra,V-Belt & Roller,73000,5,5,4.1,82,Matic
+Zeneos Sport XR Super,Ban,291000,7,8,4.2,137,Sport
+Federal Sintered,Kampas Rem,38000,7,8,4.4,85,Bebek
+Ohlins Z-Series X,Shockbreaker,1094041,10,10,5.0,108,Sport
+Mitsuboshi Racing Roller V2,V-Belt & Roller,87000,6,7,4.3,75,Matic
+Champion Platinum X,Busi,50000,6,7,4.0,148,Sport
+Yamalube Stroke 4 V2,Oli,146000,10,10,5.0,74,Bebek
+Kayaba Zeto GP Series,Shockbreaker,446000,5,5,3.9,32,Matic
+Denso Iridium IX Super,Busi,29000,5,6,4.2,16,Sport
+RCA Eco Fit Ultra,Kampas Rem,30000,6,7,4.3,86,Sport
+Elig Eco Fit Super,Kampas Rem,36000,7,6,4.2,102,Matic
+Kawahara Set Premium Ultra,V-Belt & Roller,72000,5,6,4.2,53,Matic
+Bendix Racing X,Kampas Rem,34000,6,6,4.3,63,Matic
+Sinnob Heavy Duty Set,Rantai & Gear,281000,7,8,4.2,53,Sport
+Bosch MBTX4U Pro,Aki,438000,9,10,4.5,139,Sport
+Daytona Ceramic Max,Kampas Rem,43000,6,6,4.3,73,Matic
+Michelin Fasti Pro V2,Ban,299000,7,7,4.2,120,Sport
+Toyo YTZ4V Ultra,Aki,335000,7,8,4.3,75,Sport
+YSS DTG V2,Shockbreaker,1197000,10,9,4.9,147,Bebek
+Daytona Ceramic X,Kampas Rem,50000,8,9,4.4,144,Bebek
+AHM Astra Teflon Set Max,V-Belt & Roller,92000,6,6,4.1,146,Matic
+KTC Z-Series Ultra,Shockbreaker,450000,5,5,4.0,99,Sport
+RK Takasago Heavy Duty Set V2,Rantai & Gear,152000,5,5,4.0,95,Sport
+Federal Ceramic Ultra,Kampas Rem,74000,9,9,4.7,83,Matic
+Top1 Stroke 4 Ultra,Oli,132000,9,10,4.8,76,Bebek
+Swallow Axcera,Ban,181000,5,6,3.9,118,Matic
+Kawahara Set Premium Super,V-Belt & Roller,157000,9,8,4.5,22,Matic
+Nissin Gold X,Kampas Rem,73000,10,10,4.8,50,Sport
+Kayaba Zeto Mono Premium Super,Shockbreaker,455000,5,5,4.1,126,Bebek
+Federal Racing Pro,Kampas Rem,72000,9,10,4.7,124,Sport
+NGK Iridium IX X,Busi,26000,5,5,4.0,119,Sport
+Daytona Platinum Ultra,Busi,81000,8,8,4.3,102,Matic
+Michelin Angel CiTY Super,Ban,233000,6,5,4.4,136,Matic
+AHM Astra Teflon Set Series,V-Belt & Roller,101000,7,6,4.3,103,Matic
+NGK Double Iridium Series,Busi,105000,10,10,5.0,84,Sport
+AHM Astra Standard,Kampas Rem,25000,6,5,4.2,44,Bebek
+Federal Oil Racing X,Oli,141000,9,10,4.7,21,Matic
+Ride It DTG Series,Shockbreaker,1048000,9,8,4.5,45,Bebek
+Aspira Premio Fasti Pro V2,Ban,178000,5,5,4.1,82,Sport
+Fastbike DTG Ultra,Shockbreaker,1205000,10,9,4.9,46,Bebek
+Corsa Platinum Sea Hawk Pro,Ban,358000,8,9,4.6,16,Sport
+FDR Turino,Ban,412000,9,8,4.8,91,Matic
+Swallow Sport XR Pro,Ban,168000,5,5,3.9,64,Bebek
+CLD Racing Roller Super,V-Belt & Roller,167000,10,10,4.9,90,Matic
+Liqui Moly AX5 X,Oli,70000,5,6,4.2,12,Bebek
+YSS DTG,Shockbreaker,893000,8,8,4.5,112,Matic
+Ahm Oil Supreme Ultra,Oli,94000,7,6,4.3,42,Bebek
+Elig Sintered Super,Kampas Rem,55000,9,8,4.7,138,Matic
+Aspira M6,Aki,383000,8,9,4.6,29,Sport
+Federal Oil Scooter LE Max,Oli,135000,9,9,4.5,31,Matic
+Bendix Eco Fit Super,Kampas Rem,31000,6,5,4.3,29,Bebek
+SSS Heavy Duty Set,Rantai & Gear,273000,7,8,4.3,108,Bebek
+Denso Twin Iridium Super,Busi,74000,8,9,4.6,138,Sport
+Indoparts Standard Series,Kampas Rem,27000,5,6,4.0,42,Matic
+Swallow Turino Ultra,Ban,171000,5,6,4.2,82,Sport
+KTC Hybrid Series,Shockbreaker,895000,8,8,4.3,70,Bebek
+Pertamina Enduro AX7 V2,Oli,125000,9,9,4.6,143,Bebek
+Shell Advance Briliant Pro,Oli,105000,7,6,4.3,70,Matic
+Daytona Twin Iridium Pro,Busi,70000,8,9,4.4,11,Matic
+Shell Advance Gold Ultra,Oli,93000,7,8,4.4,51,Matic
+TDR Set Premium Super,V-Belt & Roller,137000,8,7,4.5,45,Matic
+TDR Racing Roller Pro,V-Belt & Roller,158000,9,9,4.5,83,Matic
+RK Takasago Standard Set Series,Rantai & Gear,209000,6,6,4.4,149,Sport
+Castrol Power1 Racing Max,Oli,57000,5,5,4.1,114,Sport
+Fastbike Z-Series X,Shockbreaker,756000,7,6,4.3,135,Matic
+Castrol Power1 SPX2 Ultra,Oli,101000,7,6,4.4,61,Matic
+Bando Standard V-Belt Series,V-Belt & Roller,125000,8,9,4.4,49,Matic
+Corsa Platinum Axcera Ultra,Ban,414000,9,10,4.7,125,Bebek
+TDR Standard,Busi,59000,7,7,4.4,143,Sport
+Toyo Gel MTZ5S X,Aki,431000,9,9,4.7,50,Matic
+Ahm Oil Street X,Oli,146000,10,10,4.7,118,Matic
+Bosch Super Iridium Super,Busi,96000,9,9,4.5,102,Sport
+Castrol Power1 Racing Series,Oli,61000,5,5,4.0,29,Matic
+Kayaba Zeto Tabung Atas,Shockbreaker,908000,8,8,4.6,7,Bebek
+Dunlop Sea Hawk Ultra,Ban,168000,5,6,4.0,98,Sport
+Elig Gold Ultra,Kampas Rem,60000,8,9,4.6,105,Bebek
+Federal Heavy Duty Set Max,Rantai & Gear,349000,8,9,4.4,138,Bebek
+KTC Tabung Atas Pro,Shockbreaker,896000,8,9,4.4,125,Bebek
+Top1 Racing X,Oli,91000,6,7,4.2,5,Sport
+TDR Racing Edition Ultra,Rantai & Gear,487000,10,10,4.7,144,Matic
+Daytona Standard Max,Busi,24000,5,5,4.0,78,Bebek
+Daytona Twin Iridium X,Busi,50000,6,6,4.4,66,Sport
+SSS Racing Edition Super,Rantai & Gear,353000,8,7,4.4,27,Sport
+Mitsuboshi Teflon Set,V-Belt & Roller,78000,5,5,4.2,34,Matic
+YSS DTG Series,Shockbreaker,1052000,9,10,4.5,126,Sport
+Aspira Premio City Grip V2,Ban,300000,7,6,4.4,118,Bebek
+Shorai M6 Max,Aki,479000,10,10,4.9,7,Bebek
+Motobatt Gel MTZ5S Super,Aki,437000,9,10,4.6,149,Bebek
+Bando Teflon Set Pro,V-Belt & Roller,122000,8,9,4.6,22,Matic
+Yuasa Lithium,Aki,425000,9,8,4.5,145,Matic
+Ohlins DTG X,Shockbreaker,1102839,10,10,5.0,59,Sport
+Mitsuboshi Racing Roller Series,V-Belt & Roller,97000,6,5,4.2,8,Matic
+FDR Blaze,Ban,416000,9,9,4.6,102,Sport
+Ohlins Z-Series Super,Shockbreaker,1129234,10,10,5.0,107,Sport
+Bando Set Premium Series,V-Belt & Roller,153000,9,8,4.5,34,Matic
+Toyo YTZ4V X,Aki,438000,9,8,4.5,118,Bebek
+Shell Advance AX5 Max,Oli,83000,6,5,4.1,43,Sport
+Castrol Power1 Gold Series,Oli,70000,5,6,3.9,36,Bebek
+RK Takasago Hyper Chain V2,Rantai & Gear,279000,7,7,4.2,139,Matic
+RCA Heavy Duty Ultra,Kampas Rem,35000,7,8,4.5,88,Sport
+Top1 AX5 Max,Oli,149000,10,10,4.9,126,Matic
+NGK Iridium IX V2,Busi,84000,8,8,4.4,71,Sport
+Zeneos Blaze V2,Ban,175000,5,5,4.0,128,Matic
+Federal Heavy Duty V2,Kampas Rem,62000,8,9,4.6,98,Bebek
+Brisk Iridium IX Ultra,Busi,29000,5,5,4.1,33,Sport
+Daytona Standard Pro,Kampas Rem,44000,6,7,4.4,33,Matic
+KTC DTG Series,Shockbreaker,601000,6,5,4.3,11,Sport
+Dunlop Fasti Pro Super,Ban,410000,9,8,4.8,41,Sport
+Fastbike DTG Super,Shockbreaker,902000,8,9,4.7,148,Bebek
+Indoparts Hyper Chain Max,Rantai & Gear,476000,10,9,4.9,141,Matic
+Daytona Sintered Pro,Kampas Rem,48000,8,9,4.4,120,Sport
+Ohlins Hybrid X,Shockbreaker,1313237,10,10,5.0,109,Sport
+Aspira Premio Angel CiTY Pro,Ban,410000,9,9,4.6,37,Matic
+FDR Fasti Pro Series,Ban,345000,8,8,4.3,85,Sport
+Kawahara Standard V-Belt Max,V-Belt & Roller,139000,8,7,4.5,115,Matic
+Castrol Power1 Racing Ultra,Oli,90000,6,7,4.1,115,Matic
+Bosch Lithium Super,Aki,437000,9,10,4.5,132,Sport
+CLD Set Premium V2,V-Belt & Roller,168000,10,10,4.7,53,Matic
+Showal Hybrid Series,Shockbreaker,456000,5,6,4.0,76,Matic
+Toyo GTZ5S X,Aki,339000,7,8,4.2,24,Sport
+NGK Super Iridium,Busi,109000,10,9,4.7,95,Sport
+Daytona Heavy Duty,Kampas Rem,54000,8,9,4.6,61,Bebek
+NGK Twin Iridium Ultra,Busi,39000,6,6,4.4,87,Matic
+Ipone SPX2 Super,Oli,75000,5,5,3.9,24,Bebek
+Kayaba Zeto Extreme X,Shockbreaker,1054000,9,10,4.5,18,Bebek
+Shell Advance Gold X,Oli,95000,7,8,4.2,142,Bebek
+Showal GP Series Series,Shockbreaker,458000,5,5,4.1,49,Matic
+Motul AX5 Max,Oli,96000,7,6,4.5,82,Sport
+Top1 AX7 Series,Oli,92000,6,5,4.2,84,Matic
+Toyo Standard Dry V2,Aki,284000,6,5,4.4,112,Matic
+TDR Iridium IX Ultra,Busi,38000,5,5,4.1,40,Sport
+RCA Standard X,Kampas Rem,58000,9,8,4.6,112,Matic
+Shorai GTZ5S Max,Aki,432000,9,8,4.7,129,Bebek
+Ohlins GP Series Series,Shockbreaker,1108876,10,10,5.0,137,Matic
+YSS Mono Premium V2,Shockbreaker,904000,8,8,4.5,77,Matic
+Zeneos Platinum V2,Ban,237000,6,5,4.3,59,Matic
+Zeneos Angel CiTY Series,Ban,408000,9,9,4.5,22,Bebek
+Federal Oil AX7,Oli,72000,5,5,4.1,150,Sport
+Yuasa GTZ5S Pro,Aki,377000,8,7,4.7,105,Matic
+SSS Standard Set Ultra,Rantai & Gear,486000,10,10,5.0,75,Sport
+Dunlop Blaze Super,Ban,363000,8,9,4.5,126,Bebek
+Aspira Premio Axcera V2,Ban,246000,6,7,4.3,5,Matic
+Tajima Racing Edition V2,Rantai & Gear,215000,6,7,4.4,73,Matic
+Pertamina Enduro Scooter LE X,Oli,99000,7,8,4.4,59,Matic
+Elig Eco Fit,Kampas Rem,35000,6,6,4.2,46,Bebek
+FDR Platinum Max,Ban,173000,5,5,4.2,91,Matic
+FDR Sea Hawk V2,Ban,416000,9,10,4.7,138,Bebek
+Motobatt Gel MTZ5S Series,Aki,420000,9,10,4.8,8,Sport
+Toyo GTZ5S V2,Aki,484000,10,10,4.8,23,Matic
+Aspira Premio Turino Pro,Ban,187000,5,6,3.9,85,Bebek
+Shell Advance Racing X,Oli,91000,7,7,4.5,100,Matic
+NGK Double Iridium Ultra,Busi,55000,7,7,4.5,35,Sport
+Kawahara Racing Roller Series,V-Belt & Roller,78000,5,5,4.0,26,Matic
+RCA Heavy Duty,Kampas Rem,62000,9,8,4.5,130,Matic
+TDR Standard V-Belt Series,V-Belt & Roller,168000,10,10,4.9,131,Matic
+AHM Astra Ceramic V2,Kampas Rem,26000,5,6,3.9,17,Bebek
+Ride It Hybrid Series,Shockbreaker,890000,8,7,4.4,64,Sport
+Bosch Silver Max,Busi,87000,9,8,4.5,43,Sport
+Bosch Lithium,Aki,285000,6,7,4.1,72,Sport
+KTC Z-Series Max,Shockbreaker,596000,6,6,4.0,118,Bebek
+Daytona Ceramic Series,Kampas Rem,72000,9,8,4.7,22,Matic
+Michelin Sport XR,Ban,180000,5,5,3.9,43,Bebek
+TDR Double Iridium,Busi,100000,10,10,4.9,92,Matic
+Mitsuboshi Set Premium V2,V-Belt & Roller,100000,7,6,4.2,47,Matic
+Federal Racing Max,Kampas Rem,68000,9,8,4.6,57,Sport
+KTC GP Series Pro,Shockbreaker,749000,7,6,4.5,46,Bebek
+Champion Standard Ultra,Busi,102000,9,10,4.5,36,Matic
+DBS Extreme,Shockbreaker,602000,6,5,4.1,13,Bebek
+Ipone Briliant Super,Oli,132000,9,8,4.8,56,Sport
+Aspira Lithium Series,Aki,421000,9,8,4.5,49,Bebek
+Liqui Moly SPX2 Super,Oli,140000,9,9,4.7,78,Sport
+Brisk Platinum Ultra,Busi,78000,8,7,4.3,27,Sport
+Federal Heavy Duty Set X,Rantai & Gear,145000,5,5,4.1,119,Sport
+Kayaba Zeto DTG Ultra,Shockbreaker,608000,6,6,4.2,39,Bebek
+Michelin Sport XR X,Ban,187000,5,5,3.9,93,Sport
+YSS Z-Series Super,Shockbreaker,603000,6,7,4.1,119,Matic
+Indoparts Eco Fit Pro,Kampas Rem,67000,9,9,4.8,102,Sport
+Fastbike Mono Premium X,Shockbreaker,440000,5,6,4.2,92,Matic
+Bando Set Premium Pro,V-Belt & Roller,174000,10,9,4.8,149,Matic
+DBS Tabung Atas X,Shockbreaker,594000,6,6,4.4,34,Sport
+Liqui Moly Gold,Oli,92000,6,5,4.1,67,Sport
+Aspira Premio Pro Ultra,Ban,238000,6,7,4.3,89,Matic
+Yuasa MBTX4U Max,Aki,429000,9,9,4.8,140,Sport
+Ride It DTG Max,Shockbreaker,902000,8,8,4.6,116,Sport
+Castrol Power1 MPX2 Max,Oli,92000,7,8,4.4,73,Bebek
+Top1 Super Pro,Oli,113000,8,7,4.3,95,Sport
+GS Astra MBTX4U Ultra,Aki,439000,9,8,4.6,86,Sport
+Toyo Gel MTZ5S Pro,Aki,479000,10,10,4.8,132,Bebek
+Ride It Z-Series V2,Shockbreaker,1056000,9,10,4.8,77,Sport
+Castrol Power1 Stroke 4 Series,Oli,59000,5,5,4.2,75,Bebek
+Corsa Platinum Angel CiTY Series,Ban,460000,10,10,4.9,55,Sport
+Aspira GM5Z,Aki,280000,6,7,4.0,51,Bebek
+Indoparts Hyper Chain Ultra,Rantai & Gear,277000,7,7,4.3,58,Matic
+Nissin Ceramic X,Kampas Rem,68000,9,8,4.8,76,Sport
+GS Astra Lithium Pro,Aki,325000,7,8,4.3,150,Bebek
+Toyo M6 Ultra,Aki,424000,9,9,4.7,91,Sport
+TDR Teflon Set V2,V-Belt & Roller,156000,9,8,4.6,140,Matic
+DID 428 Gold Max,Rantai & Gear,353000,8,9,4.7,77,Sport
+RK Takasago Racing Edition Pro,Rantai & Gear,486000,10,10,4.9,105,Matic
+Corsa Platinum Angel CiTY Max,Ban,464000,10,9,5.0,47,Bebek
+Shell Advance Racing Ultra,Oli,139000,9,9,4.7,14,Sport
+Federal Eco Fit Max,Kampas Rem,29000,6,7,4.3,144,Sport
+RK Takasago Standard Set Super,Rantai & Gear,413000,9,10,4.5,96,Matic
+YSS Extreme Pro,Shockbreaker,752000,7,7,4.5,67,Sport
+Motobatt Lithium V2,Aki,375000,8,8,4.6,23,Matic
+Bendix Sintered,Kampas Rem,52000,8,9,4.4,17,Bebek
+Toyo Lithium Super,Aki,239000,5,6,4.1,66,Bebek
+Evalube Supreme Ultra,Oli,133000,9,9,4.8,107,Matic
+Gates Powerlink Standard V-Belt X,V-Belt & Roller,114000,7,6,4.5,111,Matic
+FDR Sport XR X,Ban,470000,10,10,4.8,7,Sport
+TDR Standard Set Pro,Rantai & Gear,279000,7,8,4.4,41,Sport
+KTC Z-Series Series,Shockbreaker,600000,6,5,4.1,119,Matic
+Indoparts Standard Max,Kampas Rem,69000,9,10,4.5,29,Bebek
+Bendix Standard X,Kampas Rem,81000,10,10,5.0,78,Matic
+Kawahara Standard V-Belt,V-Belt & Roller,154000,9,8,4.5,81,Matic
+Bosch MBTX4U,Aki,422000,9,10,4.8,66,Bebek
